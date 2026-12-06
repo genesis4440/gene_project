@@ -1,0 +1,336 @@
+{
+  "_meta": {
+    "browser": "Chromium 149.0.7827.55 (Playwright, headless)",
+    "run_at": "2026-11-10T20:26:50.761835",
+    "viewport": "1280x800"
+  },
+  "TC-01": {
+    "titles": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "prices": [
+      "$360",
+      "$820",
+      "$650",
+      "$800",
+      "$790",
+      "$320",
+      "$700",
+      "$790",
+      "$790"
+    ],
+    "imgs_loaded": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "shot": "TC-01.png"
+  },
+  "TC-02": {
+    "Phones": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9"
+    ],
+    "Laptops": [
+      "Sony vaio i5",
+      "Sony vaio i7",
+      "MacBook air",
+      "Dell i7 8gb",
+      "2017 Dell 15.6 Inch",
+      "MacBook Pro"
+    ],
+    "Monitors": [
+      "Apple monitor 24",
+      "ASUS Full HD"
+    ],
+    "shot": [
+      "TC-02-phones.png",
+      "TC-02-laptops.png",
+      "TC-02-monitors.png"
+    ]
+  },
+  "TC-03": {
+    "page1": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "page2": [
+      "Apple monitor 24",
+      "MacBook air",
+      "Dell i7 8gb",
+      "2017 Dell 15.6 Inch",
+      "ASUS Full HD",
+      "MacBook Pro"
+    ],
+    "shot": "TC-03.png"
+  },
+  "TC-04": {
+    "page1": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "after_prev": [
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7",
+      "Apple monitor 24"
+    ],
+    "missing": [
+      "Samsung galaxy s6"
+    ],
+    "extra": [
+      "Apple monitor 24"
+    ],
+    "shot": "TC-04.png"
+  },
+  "TC-05": {
+    "catalog": [
+      "Samsung galaxy s6",
+      "$360"
+    ],
+    "detail": [
+      "Samsung galaxy s6",
+      "$360 *includes tax",
+      "The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded."
+    ],
+    "url": "https://www.demoblaze.com/prod.html?idp_=1",
+    "shot": "TC-05.png"
+  },
+  "TC-06": {
+    "url": "https://www.demoblaze.com/prod.html?idp_=9999#",
+    "name": "undefined",
+    "price": "$undefined *includes tax",
+    "add_btn_visible": true,
+    "add_alert": "Product added",
+    "shot": "TC-06.png"
+  },
+  "TC-07": {
+    "alert": "Product added",
+    "cart": {
+      "rows": [
+        [
+          "Samsung galaxy s6",
+          "360"
+        ]
+      ],
+      "total": "360"
+    },
+    "cart_after_reload": {
+      "rows": [],
+      "total": ""
+    },
+    "cookie": "f428be94-c930-b149-3b15-ef8b4716f5e6",
+    "shot": [
+      "TC-07a.png",
+      "TC-07.png"
+    ]
+  },
+  "TC-08": {
+    "alert": "Product added",
+    "cart": {
+      "rows": [
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ]
+      ],
+      "total": "1010"
+    },
+    "expected_total": 1010,
+    "shot": "TC-08.png"
+  },
+  "TC-09": {
+    "after_one": {
+      "rows": [
+        [
+          "Samsung galaxy s6",
+          "360"
+        ]
+      ],
+      "total": "360"
+    },
+    "after_all": {
+      "rows": [],
+      "total": ""
+    },
+    "after_reload": {
+      "rows": [],
+      "total": ""
+    },
+    "shot": [
+      "TC-09a.png",
+      "TC-09.png"
+    ]
+  },
+  "TC-10": {
+    "alert": "Product added",
+    "user_cookie": null,
+    "api_calls": [
+      {
+        "url": "https://api.demoblaze.com/addtocart",
+        "body": "{\"id\":\"3816a6b3-d7bd-5b94-030b-7210b10a4c7c\",\"cookie\":\"\",\"prod_id\":1,\"flag\":false}"
+      },
+      {
+        "url": "https://api.demoblaze.com/viewcart",
+        "body": "{\"cookie\":\"\",\"flag\":false}"
+      }
+    ],
+    "rows": 233,
+    "total": "144220",
+    "distinct_titles": [
+      "2017 Dell 15.6 Inch",
+      "ASUS Full HD",
+      "Apple monitor 24",
+      "Dell i7 8gb",
+      "HTC One M9",
+      "Iphone 6 32gb",
+      "MacBook Pro",
+      "MacBook air",
+      "Nexus 6",
+      "Samsung galaxy s6",
+      "Samsung galaxy s7",
+      "Sony vaio i5"
+    ],
+    "shot": "TC-10.png"
+  },
+  "TC-11": {
+    "alert": "Please fill out Name and Creditcard.",
+    "sweet": null,
+    "modal_open": true,
+    "shot": "TC-11.png"
+  },
+  "TC-12": {
+    "total_before": "360",
+    "modal_total": "Total: 360",
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 5754483\nAmount: 360 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "browser_date": "11/10/2026",
+    "landing_after_ok": "https://www.demoblaze.com/index.html",
+    "cart_after": {
+      "rows": [],
+      "total": ""
+    },
+    "shot": "TC-12.png"
+  },
+  "TC-13": {
+    "cart_before": {
+      "rows": [],
+      "total": ""
+    },
+    "modal_total": "Total:",
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 3107077\nAmount: 0 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": "TC-13.png"
+  },
+  "TC-14": {
+    "modal_total": "Total: 360",
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 4608429\nAmount: 360 USD\nCard Number: abcd\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": "TC-14.png"
+  },
+  "TC-15": {
+    "modal_total": "Total: 360",
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 10096\nAmount: 360 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": [
+      "TC-15a.png",
+      "TC-15.png"
+    ]
+  },
+  "TC-16": {
+    "email": "correo-invalido",
+    "name": "QA Tester",
+    "message": "Mensaje de prueba QA (email invalido)",
+    "alert": "Thanks for the message!!",
+    "modal_closed": true,
+    "shot": [
+      "TC-16a.png",
+      "TC-16.png"
+    ]
+  },
+  "TC-17": {
+    "email": "",
+    "name": "",
+    "message": "",
+    "alert": "Thanks for the message!!",
+    "modal_closed": true,
+    "shot": [
+      "TC-17a.png",
+      "TC-17.png"
+    ]
+  },
+  "TC-18": {
+    "alert": "Please fill out Username and Password.",
+    "modal_open": true,
+    "shot": "TC-18.png"
+  },
+  "TC-19": {
+    "alert": "Please fill out Username and Password.",
+    "modal_open": true,
+    "shot": "TC-19.png"
+  },
+  "TC-20": {
+    "video": {
+      "src": "https://hls.demoblaze.com/index.m3u8",
+      "readyState": 4,
+      "error": null,
+      "paused": false,
+      "t": 4.886828
+    },
+    "shot": "TC-20.png"
+  }
+}

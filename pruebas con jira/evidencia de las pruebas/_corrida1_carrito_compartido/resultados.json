@@ -1,0 +1,2062 @@
+{
+  "TC-01": {
+    "titles": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "prices": [
+      "$360",
+      "$820",
+      "$650",
+      "$800",
+      "$790",
+      "$320",
+      "$700",
+      "$790",
+      "$790"
+    ],
+    "imgs_loaded": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "shot": "TC-01.png"
+  },
+  "TC-02": {
+    "category": "Phones",
+    "titles": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "shot": "TC-02.png"
+  },
+  "TC-03": {
+    "category": "Laptops",
+    "titles": [
+      "Sony vaio i5",
+      "Sony vaio i7",
+      "MacBook air",
+      "Dell i7 8gb",
+      "2017 Dell 15.6 Inch",
+      "MacBook Pro"
+    ],
+    "shot": "TC-03.png"
+  },
+  "TC-04": {
+    "category": "Monitors",
+    "titles": [
+      "Apple monitor 24",
+      "ASUS Full HD"
+    ],
+    "shot": "TC-04.png"
+  },
+  "TC-05": {
+    "page1": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "page2": [
+      "Apple monitor 24",
+      "MacBook air",
+      "Dell i7 8gb",
+      "2017 Dell 15.6 Inch",
+      "ASUS Full HD",
+      "MacBook Pro"
+    ],
+    "shot": "TC-05.png"
+  },
+  "TC-06": {
+    "page1": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7"
+    ],
+    "after_prev": [
+      "Nokia lumia 1520",
+      "Nexus 6",
+      "Samsung galaxy s7",
+      "Iphone 6 32gb",
+      "Sony xperia z5",
+      "HTC One M9",
+      "Sony vaio i5",
+      "Sony vaio i7",
+      "Apple monitor 24"
+    ],
+    "missing": [
+      "Samsung galaxy s6"
+    ],
+    "extra": [
+      "Apple monitor 24"
+    ],
+    "shot": "TC-06.png"
+  },
+  "TC-07": {
+    "catalog": [
+      "Samsung galaxy s6",
+      "$360"
+    ],
+    "detail": [
+      "Samsung galaxy s6",
+      "$360 *includes tax",
+      "The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420 processor and it comes with 3GB of RAM. The phone packs 32GB of internal storage cannot be expanded."
+    ],
+    "url": "https://www.demoblaze.com/prod.html?idp_=1",
+    "shot": "TC-07.png"
+  },
+  "TC-08": {
+    "url": "https://www.demoblaze.com/prod.html?idp_=9999",
+    "name": "undefined",
+    "tbody": "undefined\n$undefined *includes tax\n\nProduct description\n\nundefined\n\nAdd to cart",
+    "title": "STORE",
+    "add_btn_visible": true,
+    "shot": "TC-08.png"
+  },
+  "TC-09": {
+    "alert": "Product added",
+    "cart": {
+      "rows": [
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Dell i7 8gb",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Iphone 6 32gb",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ]
+      ],
+      "total": "32060"
+    },
+    "shot": [
+      "TC-09a.png",
+      "TC-09.png"
+    ]
+  },
+  "TC-10": {
+    "alert": "Product added",
+    "cart": {
+      "rows": [
+        [
+          "Nexus 6",
+          "650"
+        ]
+      ],
+      "total": "650"
+    },
+    "shot": "TC-10.png"
+  },
+  "TC-11": {
+    "cart": {
+      "rows": [],
+      "total": ""
+    },
+    "shot": "TC-11.png"
+  },
+  "TC-12": {
+    "after_one": {
+      "rows": [
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nokia lumia 1520",
+          "820"
+        ],
+        [
+          "2017 Dell 15.6 Inch",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony xperia z5",
+          "320"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "ASUS Full HD",
+          "230"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Apple monitor 24",
+          "400"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ]
+      ],
+      "total": "72720"
+    },
+    "after_all": {
+      "rows": [
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nokia lumia 1520",
+          "820"
+        ],
+        [
+          "2017 Dell 15.6 Inch",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony xperia z5",
+          "320"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "ASUS Full HD",
+          "230"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Apple monitor 24",
+          "400"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Nexus 6",
+          "650"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "2017 Dell 15.6 Inch",
+          "700"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "2017 Dell 15.6 Inch",
+          "700"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Dell i7 8gb",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Sony vaio i7",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "Nokia lumia 1520",
+          "820"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "HTC One M9",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Sony vaio i5",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s7",
+          "800"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "MacBook air",
+          "700"
+        ],
+        [
+          "MacBook Pro",
+          "1100"
+        ],
+        [
+          "Sony vaio i7",
+          "790"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ],
+        [
+          "Samsung galaxy s6",
+          "360"
+        ]
+      ],
+      "total": "172320"
+    },
+    "after_reload": {
+      "rows": [],
+      "total": ""
+    },
+    "shot": [
+      "TC-12a.png",
+      "TC-12.png"
+    ]
+  },
+  "TC-13": {
+    "alert": "Please fill out Name and Creditcard.",
+    "sweet": null,
+    "modal_open": true,
+    "shot": "TC-13.png"
+  },
+  "TC-14": {
+    "total_before": "42470",
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 4848253\nAmount: 72280 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "browser_date": {
+      "iso": "2026-11-10T23:23:24.078Z",
+      "local": "11/10/2026"
+    },
+    "cart_after": {
+      "rows": [],
+      "total": ""
+    },
+    "shot": "TC-14.png",
+    "run_at": "2026-11-10T20:23:29.882397"
+  },
+  "TC-15": {
+    "cart_before": {
+      "rows": [],
+      "total": ""
+    },
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 5079517\nAmount: 0 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": "TC-15.png"
+  },
+  "TC-16": {
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 8221389\nAmount: 67220 USD\nCard Number: abcd\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": "TC-16.png"
+  },
+  "TC-17": {
+    "alert": null,
+    "sweet": {
+      "title": "Thank you for your purchase!",
+      "body": "Id: 9843719\nAmount: 50630 USD\nCard Number: 0000000000000000\nName: QA Tester\nDate: 10/10/2026"
+    },
+    "shot": "TC-17.png"
+  },
+  "TC-18": {
+    "email": "correo-invalido",
+    "name": "QA Tester",
+    "message": "Mensaje de prueba QA (email invalido)",
+    "alert": "Thanks for the message!!",
+    "shot": [
+      "TC-18a.png",
+      "TC-18.png"
+    ]
+  },
+  "TC-19": {
+    "email": "",
+    "name": "",
+    "message": "",
+    "alert": "Thanks for the message!!",
+    "shot": [
+      "TC-19a.png",
+      "TC-19.png"
+    ]
+  },
+  "TC-20": {
+    "alert": "Please fill out Username and Password.",
+    "shot": "TC-20.png"
+  },
+  "TC-21": {
+    "alert": "Please fill out Username and Password.",
+    "shot": "TC-21.png"
+  },
+  "TC-22": {
+    "video": {
+      "src": "https://hls.demoblaze.com/index.m3u8",
+      "readyState": 4,
+      "error": null,
+      "paused": false,
+      "t": 4.881113,
+      "errText": "This is a modal window."
+    },
+    "shot": "TC-22.png"
+  }
+}
