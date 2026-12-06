@@ -1,0 +1,230 @@
+Summary,Issue Type,Component/s,Labels,Labels.1,Description
+[TC-01] Carga inicial del catálogo,Task,Catálogo,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir la página de inicio.
+
+*Resultado esperado:*
+Productos con imagen, nombre y precio.
+
+*Resultado obtenido en última ejecución:*
+9 productos con imagen, nombre y precio; todas las imágenes cargan.
+*Estado:* Pasó"
+[TC-02] Filtro por categoría,Task,Catálogo,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Pulsar Phones. 2) Repetir con Laptops y Monitors.
+
+*Resultado esperado:*
+Cada filtro muestra solo productos de su categoría.
+
+*Resultado obtenido en última ejecución:*
+Phones: 7 teléfonos. Laptops: 6 portátiles. Monitors: 2 monitores.
+*Estado:* Pasó"
+[TC-03] Paginación: Next,Task,Catálogo,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) En inicio, pulsar Next.
+
+*Resultado esperado:*
+Página 2 con productos distintos.
+
+*Resultado obtenido en última ejecución:*
+Página 2 con 6 productos (Apple monitor 24 a MacBook Pro).
+*Estado:* Pasó"
+[TC-04] Paginación: Previous vuelve a la página 1,Task,Catálogo,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Anotar los 9 productos de inicio. 2) Next. 3) Previous.
+
+*Resultado esperado:*
+Los mismos 9 productos de la carga inicial.
+
+*Resultado obtenido en última ejecución:*
+Empieza en Nokia lumia 1520: falta Samsung galaxy s6 y aparece Apple monitor 24.
+*Estado:* Falló
+*Bug asociado:* BUG-06"
+[TC-05] Detalle de producto,Task,Producto,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) En inicio, abrir Samsung galaxy s6.
+
+*Resultado esperado:*
+Nombre, precio y descripción coinciden con el catálogo.
+
+*Resultado obtenido en última ejecución:*
+Samsung galaxy s6, $360 *includes tax, con descripción.
+*Estado:* Pasó"
+[TC-06] Producto inexistente por URL,Task,Producto,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir prod.html?idp_=9999. 2) Pulsar Add to cart.
+
+*Resultado esperado:*
+Mensaje de producto no encontrado; no se puede agregar.
+
+*Resultado obtenido en última ejecución:*
+Muestra 'undefined' y '$undefined'; Add to cart responde 'Product added'.
+*Estado:* Falló
+*Bug asociado:* BUG-07"
+[TC-07] Agregar producto al carrito,Task,Carrito,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Samsung galaxy s6. 2) Add to cart. 3) Abrir Cart y recargar.
+
+*Resultado esperado:*
+Alerta 'Product added'; el carrito muestra el producto a 360 y lo conserva al recargar.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Product added'; 1 fila a 360; persiste al recargar.
+*Estado:* Pasó"
+[TC-08] Total con varios productos,Task,Carrito,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Con Samsung galaxy s6 en el carrito, agregar Nexus 6. 2) Abrir Cart.
+
+*Resultado esperado:*
+Total=360+650=1010.
+
+*Resultado obtenido en última ejecución:*
+2 filas, Total 1010.
+*Estado:* Pasó"
+[TC-09] Eliminar productos,Task,Carrito,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Delete en Nexus 6. 2) Delete en Samsung galaxy s6.
+
+*Resultado esperado:*
+Total baja a 360; luego carrito vacío sin total.
+
+*Resultado obtenido en última ejecución:*
+Total 360 tras el primer Delete; carrito vacío y total en blanco tras el segundo.
+*Estado:* Pasó"
+[TC-10] Carrito privado al entrar por enlace directo,Task,Carrito,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Navegador nuevo, sin cookies. 2) Abrir prod.html?idp_=1. 3) Add to cart. 4) Abrir Cart.
+
+*Resultado esperado:*
+Solo Samsung galaxy s6, Total 360.
+
+*Resultado obtenido en última ejecución:*
+233 filas que nadie agregó en esta sesión; Total 144 220 y subiendo.
+*Estado:* Falló
+*Bug asociado:* BUG-01"
+[TC-11] Compra con campos vacíos,Task,Checkout,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Con 1 producto, Place Order. 2) Purchase sin datos.
+
+*Resultado esperado:*
+Bloqueo con mensaje de campos obligatorios.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Please fill out Name and Creditcard.'; el formulario sigue abierto.
+*Estado:* Pasó"
+[TC-12] Compra con datos válidos,Task,Checkout,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Con Samsung galaxy s6, Place Order. 2) Completar todos los campos. 3) Purchase. 4) OK.
+
+*Resultado esperado:*
+Confirmación con Amount 360 USD y fecha de hoy (10/11/2026); vuelve a inicio con el carrito vacío.
+
+*Resultado obtenido en última ejecución:*
+Amount 360 USD y carrito vaciado, pero la fecha dice 10/10/2026.
+*Estado:* Falló
+*Bug asociado:* BUG-04"
+[TC-13] Compra con carrito vacío,Task,Checkout,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Cart sin productos. 2) Place Order con datos válidos. 3) Purchase.
+
+*Resultado esperado:*
+Se impide la compra.
+
+*Resultado obtenido en última ejecución:*
+'Thank you for your purchase!' con Amount 0 USD.
+*Estado:* Falló
+*Bug asociado:* BUG-02"
+[TC-14] Tarjeta con letras,Task,Checkout,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Con 1 producto, Place Order. 2) Tarjeta abcd, resto válido. 3) Purchase.
+
+*Resultado esperado:*
+Tarjeta rechazada por formato.
+
+*Resultado obtenido en última ejecución:*
+Compra confirmada con 'Card Number: abcd'.
+*Estado:* Falló
+*Bug asociado:* BUG-03"
+[TC-15] Mes y año inválidos,Task,Checkout,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Con 1 producto, Place Order. 2) Mes 13, año abcd, resto válido. 3) Purchase.
+
+*Resultado esperado:*
+Mes y año rechazados.
+
+*Resultado obtenido en última ejecución:*
+Compra confirmada por 360 USD.
+*Estado:* Falló
+*Bug asociado:* BUG-03"
+[TC-16] Email con formato inválido,Task,Contacto,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Contact. 2) Email correo-invalido, nombre y mensaje válidos. 3) Send message.
+
+*Resultado esperado:*
+Email rechazado.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Thanks for the message!!' y el formulario se cierra.
+*Estado:* Falló
+*Bug asociado:* BUG-05"
+[TC-17] Envío con todos los campos vacíos,Task,Contacto,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Contact. 2) Send message sin datos.
+
+*Resultado esperado:*
+Bloqueo con mensaje de campos obligatorios.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Thanks for the message!!'.
+*Estado:* Falló
+*Bug asociado:* BUG-05"
+[TC-18] Sign up con campos vacíos,Task,Cuenta,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Sign up. 2) Pulsar Sign up sin datos.
+
+*Resultado esperado:*
+Mensaje de campos obligatorios.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Please fill out Username and Password.'; el formulario sigue abierto.
+*Estado:* Pasó"
+[TC-19] Log in con campos vacíos,Task,Cuenta,qa-test,negativo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir Log in. 2) Pulsar Log in sin datos.
+
+*Resultado esperado:*
+Mensaje de campos obligatorios.
+
+*Resultado obtenido en última ejecución:*
+Alerta 'Please fill out Username and Password'.
+*Estado:* Pasó"
+[TC-20] Reproducción del video,Task,About us,qa-test,positivo,"*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1) Abrir About us. 2) Pulsar Play.
+
+*Resultado esperado:*
+El video se reproduce.
+
+*Resultado obtenido en última ejecución:*
+Se reproduce sin error (5 s avanzados en la prueba).
+*Estado:* Pasó"

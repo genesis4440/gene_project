@@ -1,0 +1,88 @@
+﻿Summary,Issue Type,Priority,Labels,Labels,Component/s,Description
+[BUG-01] Quien entra por enlace directo a un producto comparte carrito con otros visitantes,Bug,Highest,demoblaze,sev-critica,Carrito,"*Severidad:* Crítica
+*Casos:* TC-10
+
+*Precondiciones:* Navegador sin cookies de demoblaze.com.
+
+*Pasos para reproducir*
+1. Abrir directamente https://www.demoblaze.com/prod.html?idp_=1 sin pasar por inicio.
+2. Pulsar Add to cart y aceptar la alerta.
+3. Abrir Cart.
+
+*Resultado esperado:* El carrito muestra solo Samsung galaxy s6, Total 360.
+*Resultado obtenido:* El carrito muestra 233 filas que no se agregaron en la sesión; Total 144 220 y subiendo. En la corrida 1, una compra de un solo Samsung galaxy s6 se confirmó por 72 280 USD.
+*Análisis:* La cookie 'user' solo se crea en la página de inicio. Sin ella, POST /addtocart y POST /viewcart envían ""cookie"":"""", así que todos esos visitantes comparten un carrito.
+*Evidencia:* evidencia/TC-10.png; evidencia/_corrida1_carrito_compartido/TC-14.png"
+[BUG-02] Se puede completar una compra con el carrito vacío,Bug,Highest,demoblaze,sev-alta,Checkout,"*Severidad:* Alta
+*Casos:* TC-13
+
+*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio). Carrito vacío.
+
+*Pasos para reproducir*
+1. Abrir Cart.
+2. Pulsar Place Order y completar todos los campos con datos válidos.
+3. Pulsar Purchase.
+
+*Resultado esperado:* Place Order deshabilitado o mensaje 'el carrito está vacío'; no se genera pedido.
+*Resultado obtenido:* ""Thank you for your purchase!"" con Id 3107077 y Amount: 0 USD.
+*Evidencia:* evidencia/TC-13.png"
+"[BUG-03] El checkout acepta tarjeta, mes y año con formato inválido",Bug,High,demoblaze,sev-alta,Checkout,"*Severidad:* Alta
+*Casos:* TC-14, TC-15
+*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio). Samsung galaxy s6 en el carrito.
+
+*Pasos para reproducir*
+1. Pulsar Place Order.
+2. Datos válidos salvo tarjeta 'abcd' (TC-14), o mes '13' y año 'abcd' (TC-15).
+3. Pulsar Purchase.
+
+*Resultado esperado:* Error en el campo inválido; la compra no se confirma.
+*Resultado obtenido:* La compra se confirma por 360 USD en ambos casos; la confirmación muestra 'Card Number: abcd'.
+*Análisis:* purchaseOrder() solo comprueba que Name y Credit card no estén vacíos.
+*Evidencia:* evidencia/TC-14.png; evidencia/TC-15a.png"
+[BUG-04] La confirmación de compra muestra el mes anterior,Bug,High,demoblaze,sev-media,Checkout,"*Severidad:* Media
+*Casos:* TC-12
+*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio). Samsung galaxy s6 en el carrito.
+
+*Pasos para reproducir*
+1. Pulsar Place Order y completar los campos con datos válidos.
+2. Pulsar Purchase (ejecutado el 10 nov 2026).
+
+*Resultado esperado:* Date: 10/11/2026.
+*Resultado obtenido:* Date: 10/10/2026.
+*Análisis:* La fecha se arma con date.getDate() + '/' + date.getMonth() + '/' + date.getFullYear(); getMonth() empieza en 0.
+*Evidencia:* evidencia/TC-12.png"
+[BUG-05] El formulario de contacto acepta email inválido y campos vacíos,Bug,Medium,demoblaze,sev-media,Contacto,"*Severidad:* Media
+*Casos:* TC-16, TC-17
+*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1. Pulsar Contact.
+2. Email 'correo-invalido', nombre y mensaje (TC-16), o todo vacío (TC-17).
+3. Pulsar Send message.
+
+*Resultado esperado:* Error de formato de email y de campos obligatorios; el mensaje no se envía.
+*Resultado obtenido:* Alerta ""Thanks for the message!!"" y el formulario se cierra en ambos casos.
+*Evidencia:* evidencia/TC-16a.png; evidencia/TC-16.png"
+[BUG-06] Previous no regresa a la primera página del catálogo,Bug,Medium,demoblaze,sev-media,Catálogo,"*Severidad:* Media
+*Casos:* TC-04
+*Precondiciones:* Navegador sin cookies; entrar por https://www.demoblaze.com (página de inicio).
+
+*Pasos para reproducir*
+1. Anotar los 9 productos de inicio (Samsung galaxy s6 a Sony vaio i7).
+2. Pulsar Next.
+3. Pulsar Previous.
+
+*Resultado esperado:* Los mismos 9 productos de la carga inicial.
+*Resultado obtenido:* La lista va de Nokia lumia 1520 a Apple monitor 24: falta Samsung galaxy s6 y aparece un producto de la página 2.
+*Evidencia:* evidencia/TC-04.png"
+[BUG-07] Un producto inexistente muestra 'undefined' y se puede agregar al carrito,Bug,Medium,demoblaze,sev-baja,Producto,"*Severidad:* Baja
+*Casos:* TC-06
+*Precondiciones:* Navegador abierto.
+
+*Pasos para reproducir*
+1. Abrir https://www.demoblaze.com/prod.html?idp_=9999
+2. Pulsar Add to cart.
+
+*Resultado esperado:* Mensaje 'producto no encontrado' sin botón de compra.
+*Resultado obtenido:* Título 'undefined', precio '$undefined *includes tax'; Add to cart responde 'Product added'.
+*Evidencia:* evidencia/TC-06.png"
